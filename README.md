@@ -2,18 +2,18 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-60-blue)](data/diagram-tools.json)
+[![Entries](https://img.shields.io/badge/entries-61-blue)](data/diagram-tools.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated list of **diagramming and visualization tools**: diagram-as-code DSLs, whiteboard/infinite-canvas apps, architecture and cloud diagram tools, mind mappers, ERD/database diagrammers, sequence-diagram tools, and diagram rendering libraries.
 
 > **Scope:** this list covers *diagramming tools* — things whose job is drawing diagrams. General graphic-design apps (Figma, Inkscape), BI dashboards, and data-plotting libraries (matplotlib, D3) are out of scope. Proprietary/freemium products are included but always explicitly labeled `"proprietary"` — this is a tools list, not an OSS-only list (contrast [awesome-oss-cli](https://github.com/dakotac1994/awesome-oss-cli)).
-> **Honesty policy:** every entry was checked against an official source (project repo, LICENSE file, or official site) as of 2026-09-30 — **60/60 verified**. Unverified entries carry a stated reason. Proprietary products are explicitly labeled and never presented as open source. Machine-readable data lives in [`data/diagram-tools.json`](data/diagram-tools.json).
+> **Honesty policy:** every entry was checked against an official source (project repo, LICENSE file, or official site) — **61/61 verified**. Unverified entries carry a stated reason. Proprietary products are explicitly labeled and never presented as open source. Machine-readable data lives in [`data/diagram-tools.json`](data/diagram-tools.json).
 
 ## Contents
 
 - [Diagram as Code](#diagram-as-code) — 20 entries
-- [Whiteboard & Canvas](#whiteboard--canvas) — 10 entries
+- [Whiteboard & Canvas](#whiteboard--canvas) — 11 entries
 - [Architecture & Cloud Diagrams](#architecture--cloud-diagrams) — 5 entries
 - [Mind Maps](#mind-maps) — 5 entries
 - [ERD & Database Diagrams](#erd--database-diagrams) — 10 entries
@@ -51,9 +51,10 @@ Text-first diagrams that live in version control: write a DSL, get an SVG. The d
 
 ## Whiteboard & Canvas
 
-Infinite-canvas tools for sketching with humans — brainstorming, workshops, and freeform visual thinking. (10 entries)
+Infinite-canvas tools for sketching with humans — brainstorming, workshops, and freeform visual thinking. (11 entries)
 
 - [diagrams.net](https://www.diagrams.net) — Free online diagramming app for flowcharts, UML, ERDs and more (formerly draw.io). *(Apache-2.0 · ⭐ 8,503)*
+- [drawchi](https://drawchi.app) — Excalidraw workspace with browser autosave and optional GitHub or Google Drive sync. *(MIT)*
 - [Eraser](https://www.eraser.io) — AI-powered diagramming tool that turns prompts, code and docs into production-ready diagrams. *(proprietary)*
 - [Excalidraw](https://excalidraw.com) — Hand-drawn style virtual whiteboard for sketching diagrams and collaborating in real time. *(MIT · ⭐ 133,313)*
 - [FigJam](https://www.figma.com/figjam/) — Figma's online collaborative whiteboard for brainstorming, planning and team workshops. *(proprietary)*
