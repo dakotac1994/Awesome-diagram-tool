@@ -253,6 +253,18 @@
   },
   {
     "category": "whiteboard-canvas",
+    "description": "Excalidraw workspace with browser autosave and optional GitHub or Google Drive sync.",
+    "homepage": "https://drawchi.app",
+    "license": "MIT",
+    "name": "drawchi",
+    "official_site": "https://drawchi.app",
+    "repo": "https://github.com/yuseferi/drawchi",
+    "stars": null,
+    "unverified_reason": null,
+    "verified": true
+  },
+  {
+    "category": "whiteboard-canvas",
     "description": "AI-powered diagramming tool that turns prompts, code and docs into production-ready diagrams.",
     "homepage": "https://www.eraser.io",
     "license": "proprietary",
